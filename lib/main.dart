@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:learning_app/screens/boarding_page1.dart';
+import 'package:learning_app/screens/main_navigation.dart';
 
 var height;
 var width;
@@ -22,7 +23,7 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
       ),
       debugShowCheckedModeBanner: false,
-      home: BoardingPage1(),
+      home:MainNavigation()
     );
   }
 }
