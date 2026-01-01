@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:learning_app/constants/image_constants.dart';
 import 'package:learning_app/screens/boarding_page2.dart';
 import 'package:learning_app/screens/home_page.dart';
+import 'package:learning_app/screens/main_navigation.dart';
 
 import '../constants/clipper.dart';
 import '../constants/dot.dart';
@@ -109,7 +110,7 @@ class _BoardingPage1State extends State<BoardingPage1> {
           SizedBox(height: 12),
           TextButton(
             onPressed: () {
-              Navigator.push(context, MaterialPageRoute(builder: (context) => HomePage(),));
+              Navigator.push(context, MaterialPageRoute(builder: (context) => MainNavigation(),));
             },
             child: const Text(
               "Skip",

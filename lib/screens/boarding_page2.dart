@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:learning_app/screens/home_page.dart';
+import 'package:learning_app/screens/main_navigation.dart';
 
 import '../constants/clipper.dart';
 import '../constants/dot.dart';
@@ -108,7 +109,7 @@ class _BoardingPage2State extends State<BoardingPage2> {
           SizedBox(height: 12),
           TextButton(
             onPressed: () {
-              Navigator.push(context, MaterialPageRoute(builder: (context) => HomePage(),));
+              Navigator.push(context, MaterialPageRoute(builder: (context) => MainNavigation(),));
             },
             child: const Text(
               "Skip",
