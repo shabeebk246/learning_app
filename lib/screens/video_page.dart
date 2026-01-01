@@ -28,7 +28,7 @@ class _VideoPageState extends State<VideoPage> {
         decoration: BoxDecoration(
           borderRadius: BorderRadius.circular(16),
           image: const DecorationImage(
-            image: AssetImage("assets/images/video_thumb.png"),
+            image: AssetImage("assets/images/man-sits-front-laptop-with-chart-notepad-night.png"),
             fit: BoxFit.cover,
           ),
         ),
